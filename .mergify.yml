@@ -1,6 +1,6 @@
 queue_rules:
   - name: default
-    conditions:
+    merge_conditions:
       - base=main
     merge_method: squash
     commit_message_format:
